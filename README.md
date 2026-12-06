@@ -1,3 +1,4 @@
+[![Watch the Architecture Walkthrough on Loom](https://img.shields.io/badge/Watch%20Walkthrough-Loom-2496ED?style=for-the-badge&logo=loom&logoColor=white)](https://www.loom.com/share/8f870b0ab3464db19c2be51089990fa4)
 # Lab 01 — Hosting Your First Static Website in Azure
  
 **Azure Blob Storage · Static Website Hosting · PaaS / Serverless · Azure Portal**
